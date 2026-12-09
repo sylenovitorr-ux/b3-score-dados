@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:54:03.685Z",
+  "generatedAt": "2026-12-09T12:51:11.277Z",
   "referenceDate": "2026-12-08",
   "previousReferenceDate": "2026-12-07",
   "modelVersion": "b3-score-4.0",
@@ -10,37 +10,19 @@
           "ticker": "ISAE3",
           "name": "Isa Energia",
           "price": 34.17,
-          "score": 73,
+          "score": 72,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 76,
             "valuation": 85,
             "momentum": 57,
             "risk": 69,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 69,
           "previousSignal": "sell",
-          "delta": 4
-        },
-        {
-          "ticker": "MELK3",
-          "name": "Melnick",
-          "price": 2.15,
-          "score": 71,
-          "signal": "buy",
-          "confidence": 100,
-          "parts": {
-            "fundamentals": 80,
-            "valuation": 88,
-            "momentum": 52,
-            "risk": 43,
-            "confidence": 100
-          },
-          "previousScore": 69,
-          "previousSignal": "sell",
-          "delta": 2
+          "delta": 3
         },
         {
           "ticker": "SANB3",
@@ -48,13 +30,13 @@
           "price": 13.77,
           "score": 70,
           "signal": "buy",
-          "confidence": 100,
+          "confidence": 97,
           "parts": {
             "fundamentals": 69,
             "valuation": 88,
             "momentum": 55,
             "risk": 67,
-            "confidence": 100
+            "confidence": 97
           },
           "previousScore": 68,
           "previousSignal": "sell",
@@ -66,35 +48,17 @@
           "price": 2.79,
           "score": 70,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 70,
             "valuation": 92,
             "momentum": 64,
             "risk": 34,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 68,
           "previousSignal": "sell",
           "delta": 2
-        },
-        {
-          "ticker": "ABEV3",
-          "name": "Ambev S/A",
-          "price": 16.22,
-          "score": 70,
-          "signal": "buy",
-          "confidence": 99,
-          "parts": {
-            "fundamentals": 65,
-            "valuation": 65,
-            "momentum": 70,
-            "risk": 78,
-            "confidence": 99
-          },
-          "previousScore": 69,
-          "previousSignal": "sell",
-          "delta": 1
         },
         {
           "ticker": "CEBR6",
@@ -102,13 +66,31 @@
           "price": 25.21,
           "score": 70,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 80,
             "valuation": 75,
             "momentum": 48,
             "risk": 74,
-            "confidence": 99
+            "confidence": 96
+          },
+          "previousScore": 69,
+          "previousSignal": "sell",
+          "delta": 1
+        },
+        {
+          "ticker": "MELK3",
+          "name": "Melnick",
+          "price": 2.15,
+          "score": 70,
+          "signal": "buy",
+          "confidence": 97,
+          "parts": {
+            "fundamentals": 80,
+            "valuation": 88,
+            "momentum": 52,
+            "risk": 43,
+            "confidence": 97
           },
           "previousScore": 69,
           "previousSignal": "sell",
@@ -120,13 +102,13 @@
           "price": 37.41,
           "score": 70,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 76,
             "valuation": 58,
             "momentum": 71,
             "risk": 59,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 69,
           "previousSignal": "sell",
@@ -140,13 +122,13 @@
           "price": 5.1,
           "score": 68,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 68,
             "valuation": 79,
             "momentum": 60,
             "risk": 51,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 71,
           "previousSignal": "buy",
@@ -158,13 +140,13 @@
           "price": 2.65,
           "score": 68,
           "signal": "sell",
-          "confidence": 98,
+          "confidence": 95,
           "parts": {
             "fundamentals": 65,
             "valuation": 85,
             "momentum": 65,
             "risk": 37,
-            "confidence": 98
+            "confidence": 95
           },
           "previousScore": 71,
           "previousSignal": "buy",
@@ -176,13 +158,13 @@
           "price": 5.1,
           "score": 67,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 65,
             "valuation": 76,
             "momentum": 69,
             "risk": 36,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 70,
           "previousSignal": "buy",
@@ -194,17 +176,35 @@
           "price": 2.39,
           "score": 67,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 73,
             "valuation": 92,
             "momentum": 51,
             "risk": 30,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 70,
           "previousSignal": "buy",
           "delta": -3
+        },
+        {
+          "ticker": "BEES3",
+          "name": "Banestes",
+          "price": 9.11,
+          "score": 69,
+          "signal": "sell",
+          "confidence": 96,
+          "parts": {
+            "fundamentals": 65,
+            "valuation": 80,
+            "momentum": 60,
+            "risk": 77,
+            "confidence": 96
+          },
+          "previousScore": 71,
+          "previousSignal": "buy",
+          "delta": -2
         },
         {
           "ticker": "CSUD3",
@@ -212,13 +212,13 @@
           "price": 13.91,
           "score": 69,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 70,
             "valuation": 77,
             "momentum": 61,
             "risk": 60,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 71,
           "previousSignal": "buy",
@@ -230,15 +230,33 @@
           "price": 17.44,
           "score": 69,
           "signal": "sell",
-          "confidence": 98,
+          "confidence": 95,
           "parts": {
             "fundamentals": 74,
             "valuation": 75,
             "momentum": 57,
             "risk": 63,
-            "confidence": 98
+            "confidence": 95
           },
           "previousScore": 71,
+          "previousSignal": "buy",
+          "delta": -2
+        },
+        {
+          "ticker": "GGPS3",
+          "name": "Gps",
+          "price": 10.38,
+          "score": 68,
+          "signal": "sell",
+          "confidence": 97,
+          "parts": {
+            "fundamentals": 76,
+            "valuation": 84,
+            "momentum": 53,
+            "risk": 42,
+            "confidence": 97
+          },
+          "previousScore": 70,
           "previousSignal": "buy",
           "delta": -2
         },
@@ -248,31 +266,13 @@
           "price": 5.36,
           "score": 69,
           "signal": "sell",
-          "confidence": 100,
+          "confidence": 97,
           "parts": {
             "fundamentals": 63,
             "valuation": 80,
             "momentum": 73,
             "risk": 44,
-            "confidence": 100
-          },
-          "previousScore": 70,
-          "previousSignal": "buy",
-          "delta": -1
-        },
-        {
-          "ticker": "GGPS3",
-          "name": "Gps",
-          "price": 10.38,
-          "score": 69,
-          "signal": "sell",
-          "confidence": 100,
-          "parts": {
-            "fundamentals": 76,
-            "valuation": 84,
-            "momentum": 53,
-            "risk": 42,
-            "confidence": 100
+            "confidence": 97
           },
           "previousScore": 70,
           "previousSignal": "buy",
@@ -284,13 +284,13 @@
           "price": 0.98,
           "score": 69,
           "signal": "sell",
-          "confidence": 100,
+          "confidence": 97,
           "parts": {
             "fundamentals": 78,
             "valuation": 90,
             "momentum": 51,
             "risk": 38,
-            "confidence": 100
+            "confidence": 97
           },
           "previousScore": 70,
           "previousSignal": "buy",
@@ -302,13 +302,13 @@
           "price": 8.87,
           "score": 69,
           "signal": "sell",
-          "confidence": 100,
+          "confidence": 97,
           "parts": {
             "fundamentals": 85,
             "valuation": 93,
             "momentum": 40,
             "risk": 39,
-            "confidence": 100
+            "confidence": 97
           },
           "previousScore": 70,
           "previousSignal": "buy",
@@ -320,13 +320,13 @@
           "price": 28.63,
           "score": 69,
           "signal": "sell",
-          "confidence": 100,
+          "confidence": 97,
           "parts": {
             "fundamentals": 72,
             "valuation": 75,
             "momentum": 62,
             "risk": 53,
-            "confidence": 100
+            "confidence": 97
           },
           "previousScore": 70,
           "previousSignal": "buy",
@@ -338,13 +338,13 @@
           "price": 10.01,
           "score": 69,
           "signal": "sell",
-          "confidence": 100,
+          "confidence": 97,
           "parts": {
             "fundamentals": 84,
             "valuation": 86,
             "momentum": 42,
             "risk": 45,
-            "confidence": 100
+            "confidence": 97
           },
           "previousScore": 70,
           "previousSignal": "buy",
@@ -356,13 +356,13 @@
           "price": 41.84,
           "score": 69,
           "signal": "sell",
-          "confidence": 100,
+          "confidence": 97,
           "parts": {
             "fundamentals": 80,
             "valuation": 84,
             "momentum": 40,
             "risk": 73,
-            "confidence": 100
+            "confidence": 97
           },
           "previousScore": 70,
           "previousSignal": "buy",
@@ -374,13 +374,31 @@
           "price": 20.64,
           "score": 69,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 53,
             "valuation": 76,
             "momentum": 86,
             "risk": 43,
-            "confidence": 99
+            "confidence": 96
+          },
+          "previousScore": 70,
+          "previousSignal": "buy",
+          "delta": -1
+        },
+        {
+          "ticker": "VITT3",
+          "name": "Vittia",
+          "price": 2.66,
+          "score": 69,
+          "signal": "sell",
+          "confidence": 97,
+          "parts": {
+            "fundamentals": 71,
+            "valuation": 85,
+            "momentum": 61,
+            "risk": 44,
+            "confidence": 97
           },
           "previousScore": 70,
           "previousSignal": "buy",
@@ -394,13 +412,13 @@
           "price": 1.06,
           "score": 63,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 60,
             "valuation": 92,
             "momentum": 51,
             "risk": 33,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 68,
           "previousSignal": "sell",
@@ -412,13 +430,13 @@
           "price": 10.96,
           "score": 63,
           "signal": "sell",
-          "confidence": 100,
+          "confidence": 97,
           "parts": {
             "fundamentals": 65,
             "valuation": 74,
             "momentum": 53,
             "risk": 48,
-            "confidence": 100
+            "confidence": 97
           },
           "previousScore": 68,
           "previousSignal": "sell",
@@ -430,13 +448,13 @@
           "price": 10,
           "score": 74,
           "signal": "buy",
-          "confidence": 92,
+          "confidence": 89,
           "parts": {
             "fundamentals": 75,
             "valuation": 85,
             "momentum": 74,
             "risk": 44,
-            "confidence": 92
+            "confidence": 89
           },
           "previousScore": 70,
           "previousSignal": "buy",
@@ -448,34 +466,16 @@
           "price": 7.14,
           "score": 74,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 71,
             "valuation": 92,
             "momentum": 75,
             "risk": 33,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 70,
           "previousSignal": "buy",
-          "delta": 4
-        },
-        {
-          "ticker": "ISAE3",
-          "name": "Isa Energia",
-          "price": 34.17,
-          "score": 73,
-          "signal": "buy",
-          "confidence": 99,
-          "parts": {
-            "fundamentals": 76,
-            "valuation": 85,
-            "momentum": 57,
-            "risk": 69,
-            "confidence": 99
-          },
-          "previousScore": 69,
-          "previousSignal": "sell",
           "delta": 4
         },
         {
@@ -484,13 +484,13 @@
           "price": 13.82,
           "score": 71,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 74,
             "valuation": 92,
             "momentum": 58,
             "risk": 45,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 75,
           "previousSignal": "buy",
@@ -502,13 +502,13 @@
           "price": 14.9,
           "score": 69,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 68,
             "valuation": 85,
             "momentum": 63,
             "risk": 44,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 65,
           "previousSignal": "sell",
@@ -520,13 +520,13 @@
           "price": 15.74,
           "score": 62,
           "signal": "sell",
-          "confidence": 98,
+          "confidence": 96,
           "parts": {
             "fundamentals": 60,
             "valuation": 63,
             "momentum": 59,
             "risk": 56,
-            "confidence": 98
+            "confidence": 96
           },
           "previousScore": 66,
           "previousSignal": "sell",
@@ -538,13 +538,13 @@
           "price": 9.16,
           "score": 55,
           "signal": "sell",
-          "confidence": 98,
+          "confidence": 95,
           "parts": {
             "fundamentals": 50,
             "valuation": 42,
             "momentum": 69,
             "risk": 33,
-            "confidence": 98
+            "confidence": 95
           },
           "previousScore": 59,
           "previousSignal": "sell",
@@ -556,13 +556,13 @@
           "price": 0.69,
           "score": 54,
           "signal": "sell",
-          "confidence": 97,
+          "confidence": 94,
           "parts": {
             "fundamentals": 56,
             "valuation": 76,
             "momentum": 34,
             "risk": 40,
-            "confidence": 97
+            "confidence": 94
           },
           "previousScore": 50,
           "previousSignal": "sell",
@@ -574,13 +574,13 @@
           "price": 10.8,
           "score": 54,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 52,
             "valuation": 66,
             "momentum": 44,
             "risk": 46,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 58,
           "previousSignal": "sell",
@@ -592,13 +592,13 @@
           "price": 1.13,
           "score": 52,
           "signal": "sell",
-          "confidence": 100,
+          "confidence": 97,
           "parts": {
             "fundamentals": 52,
             "valuation": 56,
             "momentum": 47,
             "risk": 33,
-            "confidence": 100
+            "confidence": 97
           },
           "previousScore": 48,
           "previousSignal": "sell",
@@ -610,13 +610,13 @@
           "price": 0.61,
           "score": 52,
           "signal": "sell",
-          "confidence": 91,
+          "confidence": 88,
           "parts": {
             "fundamentals": 40,
             "valuation": 76,
             "momentum": 52,
             "risk": 30,
-            "confidence": 91
+            "confidence": 88
           },
           "previousScore": 48,
           "previousSignal": "sell",
@@ -628,12 +628,12 @@
           "price": 9.75,
           "score": 49,
           "signal": "sell",
-          "confidence": 91,
+          "confidence": 88,
           "parts": {
             "fundamentals": 52,
             "momentum": 42,
             "risk": 39,
-            "confidence": 91
+            "confidence": 88
           },
           "previousScore": 53,
           "previousSignal": "sell",
@@ -645,15 +645,69 @@
           "price": 19.32,
           "score": 72,
           "signal": "buy",
-          "confidence": 100,
+          "confidence": 97,
           "parts": {
             "fundamentals": 83,
             "valuation": 88,
             "momentum": 55,
             "risk": 39,
-            "confidence": 100
+            "confidence": 97
           },
           "previousScore": 75,
+          "previousSignal": "buy",
+          "delta": -3
+        },
+        {
+          "ticker": "CYRE4",
+          "name": "Cyrela Realt",
+          "price": 18.43,
+          "score": 72,
+          "signal": "buy",
+          "confidence": 97,
+          "parts": {
+            "fundamentals": 85,
+            "valuation": 88,
+            "momentum": 54,
+            "risk": 40,
+            "confidence": 97
+          },
+          "previousScore": 75,
+          "previousSignal": "buy",
+          "delta": -3
+        },
+        {
+          "ticker": "ISAE3",
+          "name": "Isa Energia",
+          "price": 34.17,
+          "score": 72,
+          "signal": "buy",
+          "confidence": 96,
+          "parts": {
+            "fundamentals": 76,
+            "valuation": 85,
+            "momentum": 57,
+            "risk": 69,
+            "confidence": 96
+          },
+          "previousScore": 69,
+          "previousSignal": "sell",
+          "delta": 3
+        },
+        {
+          "ticker": "CEBR5",
+          "name": "Ceb",
+          "price": 22.47,
+          "score": 70,
+          "signal": "buy",
+          "confidence": 95,
+          "parts": {
+            "fundamentals": 80,
+            "valuation": 75,
+            "momentum": 52,
+            "risk": 71,
+            "confidence": 95
+          },
+          "previousScore": 73,
           "previousSignal": "buy",
           "delta": -3
         },
@@ -663,13 +717,13 @@
           "price": 5.1,
           "score": 68,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 68,
             "valuation": 79,
             "momentum": 60,
             "risk": 51,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 71,
           "previousSignal": "buy",
@@ -681,13 +735,13 @@
           "price": 2.65,
           "score": 68,
           "signal": "sell",
-          "confidence": 98,
+          "confidence": 95,
           "parts": {
             "fundamentals": 65,
             "valuation": 85,
             "momentum": 65,
             "risk": 37,
-            "confidence": 98
+            "confidence": 95
           },
           "previousScore": 71,
           "previousSignal": "buy",
@@ -699,53 +753,17 @@
           "price": 5.1,
           "score": 67,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 96,
           "parts": {
             "fundamentals": 65,
             "valuation": 76,
             "momentum": 69,
             "risk": 36,
-            "confidence": 99
+            "confidence": 96
           },
           "previousScore": 70,
           "previousSignal": "buy",
           "delta": -3
-        },
-        {
-          "ticker": "VSTE3",
-          "name": "Veste",
-          "price": 2.39,
-          "score": 67,
-          "signal": "sell",
-          "confidence": 99,
-          "parts": {
-            "fundamentals": 73,
-            "valuation": 92,
-            "momentum": 51,
-            "risk": 30,
-            "confidence": 99
-          },
-          "previousScore": 70,
-          "previousSignal": "buy",
-          "delta": -3
-        },
-        {
-          "ticker": "HBSA3",
-          "name": "Hidrovias",
-          "price": 3.39,
-          "score": 66,
-          "signal": "sell",
-          "confidence": 97,
-          "parts": {
-            "fundamentals": 65,
-            "valuation": 61,
-            "momentum": 71,
-            "risk": 44,
-            "confidence": 97
-          },
-          "previousScore": 63,
-          "previousSignal": "sell",
-          "delta": 3
         }
       ],
       "enteredTop4": [],
@@ -756,8 +774,8 @@
         "SOND5",
         "DOHL3"
       ],
-      "buys": 84,
-      "sells": 205,
+      "buys": 81,
+      "sells": 208,
       "evaluated": 289
     },
     "long": {
@@ -768,20 +786,39 @@
           "price": 2.79,
           "score": 70,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "fundamentals": 70,
             "valuation": 92,
             "growth": 55,
             "risk": 34,
-            "confidence": 99
+            "confidence": 98
           },
           "previousScore": 67,
           "previousSignal": "sell",
           "delta": 3
         }
       ],
-      "newSells": [],
+      "newSells": [
+        {
+          "ticker": "ARND3",
+          "name": "Arandu",
+          "price": 0.73,
+          "score": 69,
+          "signal": "sell",
+          "confidence": 74,
+          "parts": {
+            "fundamentals": 74,
+            "valuation": 94,
+            "growth": 45,
+            "risk": 30,
+            "confidence": 74
+          },
+          "previousScore": 70,
+          "previousSignal": "buy",
+          "delta": -1
+        }
+      ],
       "movers": [
         {
           "ticker": "ASAI3",
@@ -789,13 +826,13 @@
           "price": 10,
           "score": 76,
           "signal": "buy",
-          "confidence": 89,
+          "confidence": 88,
           "parts": {
             "fundamentals": 75,
             "valuation": 85,
             "growth": 85,
             "risk": 44,
-            "confidence": 89
+            "confidence": 88
           },
           "previousScore": 71,
           "previousSignal": "buy",
@@ -807,13 +844,13 @@
           "price": 26.9,
           "score": 77,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "fundamentals": 79,
             "valuation": 70,
             "growth": 85,
             "risk": 54,
-            "confidence": 99
+            "confidence": 98
           },
           "previousScore": 74,
           "previousSignal": "buy",
@@ -825,13 +862,13 @@
           "price": 2.79,
           "score": 70,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "fundamentals": 70,
             "valuation": 92,
             "growth": 55,
             "risk": 34,
-            "confidence": 99
+            "confidence": 98
           },
           "previousScore": 67,
           "previousSignal": "sell",
@@ -843,13 +880,13 @@
           "price": 28.05,
           "score": 59,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "fundamentals": 60,
             "valuation": 70,
             "growth": 41,
             "risk": 41,
-            "confidence": 99
+            "confidence": 98
           },
           "previousScore": 56,
           "previousSignal": "sell",
@@ -861,13 +898,13 @@
           "price": 11.71,
           "score": 73,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "fundamentals": 71,
             "valuation": 80,
             "growth": 80,
             "risk": 45,
-            "confidence": 99
+            "confidence": 98
           },
           "previousScore": 71,
           "previousSignal": "buy",
@@ -879,13 +916,13 @@
           "price": 2.65,
           "score": 64,
           "signal": "sell",
-          "confidence": 98,
+          "confidence": 97,
           "parts": {
             "fundamentals": 65,
             "valuation": 85,
             "growth": 41,
             "risk": 37,
-            "confidence": 98
+            "confidence": 97
           },
           "previousScore": 62,
           "previousSignal": "sell",
@@ -897,13 +934,13 @@
           "price": 16.15,
           "score": 62,
           "signal": "sell",
-          "confidence": 98,
+          "confidence": 97,
           "parts": {
             "fundamentals": 63,
             "valuation": 52,
             "growth": 71,
             "risk": 43,
-            "confidence": 98
+            "confidence": 97
           },
           "previousScore": 60,
           "previousSignal": "sell",
@@ -915,53 +952,35 @@
           "price": 26.5,
           "score": 85,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "fundamentals": 88,
             "valuation": 88,
             "growth": 85,
             "risk": 61,
-            "confidence": 99
+            "confidence": 98
           },
           "previousScore": 84,
           "previousSignal": "buy",
           "delta": 1
         },
         {
-          "ticker": "TEND3",
-          "name": "Tenda",
-          "price": 14.26,
-          "score": 84,
-          "signal": "buy",
-          "confidence": 100,
-          "parts": {
-            "fundamentals": 87,
-            "valuation": 88,
-            "growth": 92,
-            "risk": 36,
-            "confidence": 100
-          },
-          "previousScore": 83,
-          "previousSignal": "buy",
-          "delta": 1
-        },
-        {
-          "ticker": "PINE4",
-          "name": "Pine",
-          "price": 10.01,
+          "ticker": "BRSR5",
+          "name": "Banrisul",
+          "price": 17,
           "score": 83,
           "signal": "buy",
-          "confidence": 100,
+          "confidence": 80,
           "parts": {
             "fundamentals": 84,
-            "valuation": 86,
+            "valuation": 94,
             "growth": 92,
-            "risk": 45,
-            "confidence": 100
+            "risk": 47,
+            "confidence": 80
           },
-          "previousScore": 82,
+          "previousScore": 84,
           "previousSignal": "buy",
-          "delta": 1
+          "delta": -1
         },
         {
           "ticker": "ALPA4",
@@ -969,13 +988,13 @@
           "price": 10.8,
           "score": 80,
           "signal": "buy",
-          "confidence": 100,
+          "confidence": 99,
           "parts": {
             "fundamentals": 82,
             "valuation": 80,
             "growth": 85,
             "risk": 51,
-            "confidence": 100
+            "confidence": 99
           },
           "previousScore": 79,
           "previousSignal": "buy",
@@ -987,13 +1006,13 @@
           "price": 3.68,
           "score": 80,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "fundamentals": 76,
             "valuation": 88,
             "growth": 78,
             "risk": 74,
-            "confidence": 99
+            "confidence": 98
           },
           "previousScore": 79,
           "previousSignal": "buy",
@@ -1005,53 +1024,17 @@
           "price": 14.7,
           "score": 79,
           "signal": "buy",
-          "confidence": 100,
+          "confidence": 99,
           "parts": {
             "fundamentals": 79,
             "valuation": 85,
             "growth": 92,
             "risk": 33,
-            "confidence": 100
+            "confidence": 99
           },
           "previousScore": 80,
           "previousSignal": "buy",
           "delta": -1
-        },
-        {
-          "ticker": "BMGB4",
-          "name": "Banco Bmg",
-          "price": 4.77,
-          "score": 78,
-          "signal": "buy",
-          "confidence": 100,
-          "parts": {
-            "fundamentals": 76,
-            "valuation": 94,
-            "growth": 64,
-            "risk": 61,
-            "confidence": 100
-          },
-          "previousScore": 77,
-          "previousSignal": "buy",
-          "delta": 1
-        },
-        {
-          "ticker": "LPSB3",
-          "name": "Lopes Brasil",
-          "price": 0.98,
-          "score": 78,
-          "signal": "buy",
-          "confidence": 100,
-          "parts": {
-            "fundamentals": 78,
-            "valuation": 90,
-            "growth": 78,
-            "risk": 38,
-            "confidence": 100
-          },
-          "previousScore": 77,
-          "previousSignal": "buy",
-          "delta": 1
         },
         {
           "ticker": "RECV3",
@@ -1059,33 +1042,15 @@
           "price": 9.94,
           "score": 78,
           "signal": "buy",
-          "confidence": 100,
+          "confidence": 99,
           "parts": {
             "fundamentals": 79,
             "valuation": 88,
             "growth": 64,
             "risk": 59,
-            "confidence": 100
-          },
-          "previousScore": 77,
-          "previousSignal": "buy",
-          "delta": 1
-        },
-        {
-          "ticker": "BRAV3",
-          "name": "Brava",
-          "price": 12.07,
-          "score": 76,
-          "signal": "buy",
-          "confidence": 99,
-          "parts": {
-            "fundamentals": 68,
-            "valuation": 92,
-            "growth": 87,
-            "risk": 51,
             "confidence": 99
           },
-          "previousScore": 75,
+          "previousScore": 77,
           "previousSignal": "buy",
           "delta": 1
         },
@@ -1095,51 +1060,123 @@
           "price": 0.76,
           "score": 75,
           "signal": "buy",
-          "confidence": 98,
+          "confidence": 97,
           "parts": {
             "fundamentals": 81,
             "valuation": 94,
             "growth": 50,
             "risk": 37,
-            "confidence": 98
+            "confidence": 97
           },
           "previousScore": 76,
           "previousSignal": "buy",
           "delta": -1
         },
         {
-          "ticker": "CPFE3",
-          "name": "Cpfl Energia",
-          "price": 42.42,
-          "score": 71,
-          "signal": "buy",
-          "confidence": 100,
+          "ticker": "ARND3",
+          "name": "Arandu",
+          "price": 0.73,
+          "score": 69,
+          "signal": "sell",
+          "confidence": 74,
           "parts": {
-            "fundamentals": 70,
-            "valuation": 75,
-            "growth": 58,
-            "risk": 68,
-            "confidence": 100
+            "fundamentals": 74,
+            "valuation": 94,
+            "growth": 45,
+            "risk": 30,
+            "confidence": 74
           },
           "previousScore": 70,
           "previousSignal": "buy",
+          "delta": -1
+        },
+        {
+          "ticker": "BEES3",
+          "name": "Banestes",
+          "price": 9.11,
+          "score": 68,
+          "signal": "sell",
+          "confidence": 98,
+          "parts": {
+            "fundamentals": 65,
+            "valuation": 80,
+            "growth": 48,
+            "risk": 77,
+            "confidence": 98
+          },
+          "previousScore": 69,
+          "previousSignal": "sell",
+          "delta": -1
+        },
+        {
+          "ticker": "HBSA3",
+          "name": "Hidrovias",
+          "price": 3.39,
+          "score": 64,
+          "signal": "sell",
+          "confidence": 95,
+          "parts": {
+            "fundamentals": 65,
+            "valuation": 61,
+            "growth": 70,
+            "risk": 44,
+            "confidence": 95
+          },
+          "previousScore": 65,
+          "previousSignal": "sell",
+          "delta": -1
+        },
+        {
+          "ticker": "BRKM3",
+          "name": "Braskem",
+          "price": 3.52,
+          "score": 49,
+          "signal": "sell",
+          "confidence": 97,
+          "parts": {
+            "fundamentals": 43,
+            "valuation": 60,
+            "growth": 42,
+            "risk": 40,
+            "confidence": 97
+          },
+          "previousScore": 48,
+          "previousSignal": "sell",
           "delta": 1
         },
         {
-          "ticker": "QUAL3",
-          "name": "Qualicorp",
-          "price": 1.72,
-          "score": 68,
+          "ticker": "RNEW4",
+          "name": "Renova",
+          "price": 0.65,
+          "score": 48,
           "signal": "sell",
-          "confidence": 100,
+          "confidence": 95,
           "parts": {
-            "fundamentals": 61,
-            "valuation": 92,
-            "growth": 64,
-            "risk": 40,
-            "confidence": 100
+            "fundamentals": 41,
+            "valuation": 56,
+            "growth": 52,
+            "risk": 33,
+            "confidence": 95
           },
-          "previousScore": 67,
+          "previousScore": 47,
+          "previousSignal": "sell",
+          "delta": 1
+        },
+        {
+          "ticker": "BRKM6",
+          "name": "Braskem",
+          "price": 3.5,
+          "score": 47,
+          "signal": "sell",
+          "confidence": 94,
+          "parts": {
+            "fundamentals": 43,
+            "valuation": 60,
+            "growth": 42,
+            "risk": 26,
+            "confidence": 94
+          },
+          "previousScore": 46,
           "previousSignal": "sell",
           "delta": 1
         }
@@ -1156,8 +1193,8 @@
         "BRSR3",
         "OFSA3"
       ],
-      "buys": 117,
-      "sells": 172,
+      "buys": 116,
+      "sells": 173,
       "evaluated": 289
     },
     "dividends": {
@@ -1170,13 +1207,13 @@
           "price": 2.79,
           "score": 58,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "quality": 47,
             "dividends": 56,
             "valuation": 92,
             "risk": 34,
-            "confidence": 99
+            "confidence": 98
           },
           "previousScore": 54,
           "previousSignal": "sell",
@@ -1188,13 +1225,13 @@
           "price": 14.26,
           "score": 80,
           "signal": "buy",
-          "confidence": 100,
+          "confidence": 99,
           "parts": {
             "quality": 89,
             "dividends": 76,
             "valuation": 88,
             "risk": 36,
-            "confidence": 100
+            "confidence": 99
           },
           "previousScore": 78,
           "previousSignal": "buy",
@@ -1206,13 +1243,13 @@
           "price": 10.8,
           "score": 76,
           "signal": "buy",
-          "confidence": 100,
+          "confidence": 99,
           "parts": {
             "quality": 84,
             "dividends": 71,
             "valuation": 80,
             "risk": 51,
-            "confidence": 100
+            "confidence": 99
           },
           "previousScore": 74,
           "previousSignal": "buy",
@@ -1224,71 +1261,17 @@
           "price": 10,
           "score": 66,
           "signal": "sell",
-          "confidence": 89,
+          "confidence": 88,
           "parts": {
             "quality": 79,
             "dividends": 48,
             "valuation": 85,
             "risk": 44,
-            "confidence": 89
+            "confidence": 88
           },
           "previousScore": 64,
           "previousSignal": "sell",
           "delta": 2
-        },
-        {
-          "ticker": "ITSA4",
-          "name": "Itausa",
-          "price": 12.95,
-          "score": 81,
-          "signal": "buy",
-          "confidence": 100,
-          "parts": {
-            "quality": 74,
-            "dividends": 88,
-            "valuation": 80,
-            "risk": 68,
-            "confidence": 100
-          },
-          "previousScore": 80,
-          "previousSignal": "buy",
-          "delta": 1
-        },
-        {
-          "ticker": "ITUB3",
-          "name": "Itauunibanco",
-          "price": 43.42,
-          "score": 79,
-          "signal": "buy",
-          "confidence": 100,
-          "parts": {
-            "quality": 68,
-            "dividends": 88,
-            "valuation": 80,
-            "risk": 69,
-            "confidence": 100
-          },
-          "previousScore": 78,
-          "previousSignal": "buy",
-          "delta": 1
-        },
-        {
-          "ticker": "CEBR3",
-          "name": "Ceb",
-          "price": 22.9,
-          "score": 76,
-          "signal": "buy",
-          "confidence": 99,
-          "parts": {
-            "quality": 83,
-            "dividends": 67,
-            "valuation": 75,
-            "risk": 68,
-            "confidence": 99
-          },
-          "previousScore": 75,
-          "previousSignal": "buy",
-          "delta": 1
         },
         {
           "ticker": "BMOB3",
@@ -1296,35 +1279,35 @@
           "price": 26.9,
           "score": 74,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "quality": 82,
             "dividends": 69,
             "valuation": 70,
             "risk": 54,
-            "confidence": 99
+            "confidence": 98
           },
           "previousScore": 73,
           "previousSignal": "buy",
           "delta": 1
         },
         {
-          "ticker": "BEES4",
+          "ticker": "BEES3",
           "name": "Banestes",
-          "price": 9.4,
-          "score": 71,
+          "price": 9.11,
+          "score": 70,
           "signal": "buy",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "quality": 49,
             "dividends": 82,
             "valuation": 80,
             "risk": 77,
-            "confidence": 99
+            "confidence": 98
           },
-          "previousScore": 70,
+          "previousScore": 71,
           "previousSignal": "buy",
-          "delta": 1
+          "delta": -1
         },
         {
           "ticker": "SEER3",
@@ -1332,13 +1315,13 @@
           "price": 11.71,
           "score": 68,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "quality": 70,
             "dividends": 64,
             "valuation": 80,
             "risk": 45,
-            "confidence": 99
+            "confidence": 98
           },
           "previousScore": 67,
           "previousSignal": "sell",
@@ -1350,51 +1333,15 @@
           "price": 16.35,
           "score": 67,
           "signal": "sell",
-          "confidence": 89,
+          "confidence": 88,
           "parts": {
             "quality": 34,
             "dividends": 85,
             "valuation": 95,
             "risk": 64,
-            "confidence": 89
+            "confidence": 88
           },
           "previousScore": 66,
-          "previousSignal": "sell",
-          "delta": 1
-        },
-        {
-          "ticker": "PFRM3",
-          "name": "Profarma",
-          "price": 8.29,
-          "score": 67,
-          "signal": "sell",
-          "confidence": 100,
-          "parts": {
-            "quality": 63,
-            "dividends": 59,
-            "valuation": 90,
-            "risk": 53,
-            "confidence": 100
-          },
-          "previousScore": 66,
-          "previousSignal": "sell",
-          "delta": 1
-        },
-        {
-          "ticker": "VITT3",
-          "name": "Vittia",
-          "price": 2.66,
-          "score": 65,
-          "signal": "sell",
-          "confidence": 100,
-          "parts": {
-            "quality": 46,
-            "dividends": 75,
-            "valuation": 85,
-            "risk": 44,
-            "confidence": 100
-          },
-          "previousScore": 64,
           "previousSignal": "sell",
           "delta": 1
         },
@@ -1404,33 +1351,15 @@
           "price": 14.9,
           "score": 65,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "quality": 33,
             "dividends": 89,
             "valuation": 85,
             "risk": 44,
-            "confidence": 99
+            "confidence": 98
           },
           "previousScore": 64,
-          "previousSignal": "sell",
-          "delta": 1
-        },
-        {
-          "ticker": "VTRU3",
-          "name": "Vitrueduca",
-          "price": 13.82,
-          "score": 64,
-          "signal": "sell",
-          "confidence": 99,
-          "parts": {
-            "quality": 60,
-            "dividends": 55,
-            "valuation": 92,
-            "risk": 45,
-            "confidence": 99
-          },
-          "previousScore": 63,
           "previousSignal": "sell",
           "delta": 1
         },
@@ -1440,13 +1369,13 @@
           "price": 16.15,
           "score": 61,
           "signal": "sell",
-          "confidence": 98,
+          "confidence": 97,
           "parts": {
             "quality": 69,
             "dividends": 57,
             "valuation": 52,
             "risk": 43,
-            "confidence": 98
+            "confidence": 97
           },
           "previousScore": 60,
           "previousSignal": "sell",
@@ -1458,71 +1387,53 @@
           "price": 28.05,
           "score": 60,
           "signal": "sell",
-          "confidence": 99,
+          "confidence": 98,
           "parts": {
             "quality": 39,
             "dividends": 77,
             "valuation": 70,
             "risk": 41,
-            "confidence": 99
+            "confidence": 98
           },
           "previousScore": 59,
           "previousSignal": "sell",
           "delta": 1
         },
         {
-          "ticker": "CAML3",
-          "name": "Camil",
-          "price": 5.36,
-          "score": 59,
-          "signal": "sell",
-          "confidence": 100,
-          "parts": {
-            "quality": 26,
-            "dividends": 80,
-            "valuation": 80,
-            "risk": 44,
-            "confidence": 100
-          },
-          "previousScore": 58,
-          "previousSignal": "sell",
-          "delta": 1
-        },
-        {
-          "ticker": "REDE3",
-          "name": "Rede Energia",
-          "price": 5.16,
-          "score": 58,
-          "signal": "sell",
-          "confidence": 95,
-          "parts": {
-            "quality": 48,
-            "dividends": 52,
-            "valuation": 75,
-            "risk": 65,
-            "confidence": 95
-          },
-          "previousScore": 57,
-          "previousSignal": "sell",
-          "delta": 1
-        },
-        {
-          "ticker": "DESK3",
-          "name": "Desktop",
-          "price": 20.13,
-          "score": 54,
+          "ticker": "SOJA3",
+          "name": "Boa Safra",
+          "price": 4.25,
+          "score": 50,
           "signal": "sell",
           "confidence": 99,
           "parts": {
-            "quality": 40,
-            "dividends": 48,
+            "quality": 44,
+            "dividends": 47,
             "valuation": 63,
-            "risk": 83,
+            "risk": 42,
             "confidence": 99
           },
-          "previousScore": 53,
+          "previousScore": 51,
           "previousSignal": "sell",
-          "delta": 1
+          "delta": -1
+        },
+        {
+          "ticker": "WHRL4",
+          "name": "Whirlpool",
+          "price": 2.64,
+          "score": 45,
+          "signal": "sell",
+          "confidence": 90,
+          "parts": {
+            "quality": 26,
+            "dividends": 50,
+            "valuation": 63,
+            "risk": 42,
+            "confidence": 90
+          },
+          "previousScore": 46,
+          "previousSignal": "sell",
+          "delta": -1
         }
       ],
       "enteredTop4": [],
@@ -277113,7 +277024,7 @@
     },
     {
       "date": "2026-12-08",
-      "generatedAt": "2026-12-09T07:54:03.685Z",
+      "generatedAt": "2026-12-09T12:51:11.277Z",
       "modelVersion": "b3-score-4.0",
       "strategies": {
         "swing": {
@@ -277157,11 +277068,6 @@
             "signal": "buy",
             "price": 3.68
           },
-          "JHSF3": {
-            "score": 77,
-            "signal": "buy",
-            "price": 9.82
-          },
           "MNPR3": {
             "score": 77,
             "signal": "buy",
@@ -277177,10 +277083,10 @@
             "signal": "buy",
             "price": 0.73
           },
-          "GMAT3": {
+          "JHSF3": {
             "score": 76,
             "signal": "buy",
-            "price": 4.23
+            "price": 9.82
           },
           "MGLU3": {
             "score": 76,
@@ -277192,15 +277098,10 @@
             "signal": "buy",
             "price": 2.23
           },
-          "WIZC3": {
-            "score": 76,
-            "signal": "buy",
-            "price": 6.62
-          },
-          "BBDC3": {
+          "GMAT3": {
             "score": 75,
             "signal": "buy",
-            "price": 12.8
+            "price": 4.23
           },
           "MILS3": {
             "score": 75,
@@ -277217,6 +277118,11 @@
             "signal": "buy",
             "price": 31.67
           },
+          "WIZC3": {
+            "score": 75,
+            "signal": "buy",
+            "price": 6.62
+          },
           "ASAI3": {
             "score": 74,
             "signal": "buy",
@@ -277226,6 +277132,11 @@
             "score": 74,
             "signal": "buy",
             "price": 17.6
+          },
+          "BBDC3": {
+            "score": 74,
+            "signal": "buy",
+            "price": 12.8
           },
           "BBDC4": {
             "score": 74,
@@ -277237,16 +277148,6 @@
             "signal": "buy",
             "price": 17
           },
-          "CBAV3": {
-            "score": 74,
-            "signal": "buy",
-            "price": 11.39
-          },
-          "DEXP3": {
-            "score": 74,
-            "signal": "buy",
-            "price": 6.89
-          },
           "HAPV3": {
             "score": 74,
             "signal": "buy",
@@ -277256,16 +277157,6 @@
             "score": 74,
             "signal": "buy",
             "price": 8.54
-          },
-          "PFRM3": {
-            "score": 74,
-            "signal": "buy",
-            "price": 8.29
-          },
-          "PGMN3": {
-            "score": 74,
-            "signal": "buy",
-            "price": 2.64
           },
           "ANIM3": {
             "score": 73,
@@ -277277,15 +277168,20 @@
             "signal": "buy",
             "price": 10.13
           },
+          "CBAV3": {
+            "score": 73,
+            "signal": "buy",
+            "price": 11.39
+          },
           "CLSC3": {
             "score": 73,
             "signal": "buy",
             "price": 157.86
           },
-          "CYRE4": {
+          "DEXP3": {
             "score": 73,
             "signal": "buy",
-            "price": 18.43
+            "price": 6.89
           },
           "DEXP4": {
             "score": 73,
@@ -277302,11 +277198,6 @@
             "signal": "buy",
             "price": 6.95
           },
-          "IGTI11": {
-            "score": 73,
-            "signal": "buy",
-            "price": 23.22
-          },
           "IGTI3": {
             "score": 73,
             "signal": "buy",
@@ -277316,11 +277207,6 @@
             "score": 73,
             "signal": "buy",
             "price": 17.19
-          },
-          "ISAE3": {
-            "score": 73,
-            "signal": "buy",
-            "price": 34.17
           },
           "ISAE4": {
             "score": 73,
@@ -277337,15 +277223,15 @@
             "signal": "buy",
             "price": 12.95
           },
-          "MDNE3": {
+          "PFRM3": {
             "score": 73,
             "signal": "buy",
-            "price": 17.44
+            "price": 8.29
           },
-          "TRIS3": {
+          "PGMN3": {
             "score": 73,
             "signal": "buy",
-            "price": 4.77
+            "price": 2.64
           },
           "BMOB3": {
             "score": 72,
@@ -277362,6 +277248,11 @@
             "signal": "buy",
             "price": 19.32
           },
+          "CYRE4": {
+            "score": 72,
+            "signal": "buy",
+            "price": 18.43
+          },
           "GOAU3": {
             "score": 72,
             "signal": "buy",
@@ -277377,10 +277268,25 @@
             "signal": "buy",
             "price": 23.25
           },
+          "IGTI11": {
+            "score": 72,
+            "signal": "buy",
+            "price": 23.22
+          },
+          "ISAE3": {
+            "score": 72,
+            "signal": "buy",
+            "price": 34.17
+          },
           "LEVE3": {
             "score": 72,
             "signal": "buy",
             "price": 31.19
+          },
+          "MDNE3": {
+            "score": 72,
+            "signal": "buy",
+            "price": 17.44
           },
           "MTRE3": {
             "score": 72,
@@ -277402,6 +277308,11 @@
             "signal": "buy",
             "price": 6.24
           },
+          "TRIS3": {
+            "score": 72,
+            "signal": "buy",
+            "price": 4.77
+          },
           "UGPA3": {
             "score": 72,
             "signal": "buy",
@@ -277416,11 +277327,6 @@
             "score": 71,
             "signal": "buy",
             "price": 22.9
-          },
-          "CEBR5": {
-            "score": 71,
-            "signal": "buy",
-            "price": 22.47
           },
           "CGRA4": {
             "score": 71,
@@ -277447,11 +277353,6 @@
             "signal": "buy",
             "price": 6.63
           },
-          "MELK3": {
-            "score": 71,
-            "signal": "buy",
-            "price": 2.15
-          },
           "PINE3": {
             "score": 71,
             "signal": "buy",
@@ -277472,11 +277373,6 @@
             "signal": "buy",
             "price": 13.82
           },
-          "ABEV3": {
-            "score": 70,
-            "signal": "buy",
-            "price": 16.22
-          },
           "ALUP11": {
             "score": 70,
             "signal": "buy",
@@ -277487,10 +277383,10 @@
             "signal": "buy",
             "price": 4.52
           },
-          "BEES3": {
+          "CEBR5": {
             "score": 70,
             "signal": "buy",
-            "price": 9.11
+            "price": 22.47
           },
           "CEBR6": {
             "score": 70,
@@ -277517,6 +277413,11 @@
             "signal": "buy",
             "price": 39.14
           },
+          "MELK3": {
+            "score": 70,
+            "signal": "buy",
+            "price": 2.15
+          },
           "RDOR3": {
             "score": 70,
             "signal": "buy",
@@ -277532,15 +277433,20 @@
             "signal": "buy",
             "price": 2.79
           },
-          "VITT3": {
-            "score": 70,
-            "signal": "buy",
-            "price": 2.66
+          "ABEV3": {
+            "score": 69,
+            "signal": "sell",
+            "price": 16.22
           },
           "AZZA3": {
             "score": 69,
             "signal": "sell",
             "price": 14.7
+          },
+          "BEES3": {
+            "score": 69,
+            "signal": "sell",
+            "price": 9.11
           },
           "BMGB4": {
             "score": 69,
@@ -277552,11 +277458,6 @@
             "signal": "sell",
             "price": 5.36
           },
-          "COGN3": {
-            "score": 69,
-            "signal": "sell",
-            "price": 1.74
-          },
           "CSUD3": {
             "score": 69,
             "signal": "sell",
@@ -277566,11 +277467,6 @@
             "score": 69,
             "signal": "sell",
             "price": 12.4
-          },
-          "GGPS3": {
-            "score": 69,
-            "signal": "sell",
-            "price": 10.38
           },
           "HBTS5": {
             "score": 69,
@@ -277632,15 +277528,15 @@
             "signal": "sell",
             "price": 20.64
           },
+          "VITT3": {
+            "score": 69,
+            "signal": "sell",
+            "price": 2.66
+          },
           "WLMM4": {
             "score": 69,
             "signal": "sell",
             "price": 14.9
-          },
-          "ARML3": {
-            "score": 68,
-            "signal": "sell",
-            "price": 4.79
           },
           "BEES4": {
             "score": 68,
@@ -277656,6 +277552,11 @@
             "score": 68,
             "signal": "sell",
             "price": 17.16
+          },
+          "COGN3": {
+            "score": 68,
+            "signal": "sell",
+            "price": 1.74
           },
           "EALT4": {
             "score": 68,
@@ -277677,6 +277578,11 @@
             "signal": "sell",
             "price": 9.75
           },
+          "GGPS3": {
+            "score": 68,
+            "signal": "sell",
+            "price": 10.38
+          },
           "MATD3": {
             "score": 68,
             "signal": "sell",
@@ -277686,11 +277592,6 @@
             "score": 68,
             "signal": "sell",
             "price": 2.65
-          },
-          "PASS3": {
-            "score": 68,
-            "signal": "sell",
-            "price": 23.23
           },
           "PLPL3": {
             "score": 68,
@@ -277711,6 +277612,11 @@
             "score": 68,
             "signal": "sell",
             "price": 19.3
+          },
+          "ARML3": {
+            "score": 67,
+            "signal": "sell",
+            "price": 4.79
           },
           "CURY3": {
             "score": 67,
@@ -277742,10 +277648,10 @@
             "signal": "sell",
             "price": 5.1
           },
-          "PETR3": {
+          "PASS3": {
             "score": 67,
             "signal": "sell",
-            "price": 45.94
+            "price": 23.23
           },
           "PETR4": {
             "score": 67,
@@ -277802,20 +277708,10 @@
             "signal": "sell",
             "price": 9.65
           },
-          "EUCA3": {
-            "score": 66,
-            "signal": "sell",
-            "price": 18.15
-          },
           "FLRY3": {
             "score": 66,
             "signal": "sell",
             "price": 22.25
-          },
-          "HBSA3": {
-            "score": 66,
-            "signal": "sell",
-            "price": 3.39
           },
           "JOPA3": {
             "score": 66,
@@ -277842,6 +277738,11 @@
             "signal": "sell",
             "price": 1.6
           },
+          "PETR3": {
+            "score": 66,
+            "signal": "sell",
+            "price": 45.94
+          },
           "SYNE3": {
             "score": 66,
             "signal": "sell",
@@ -277851,11 +277752,6 @@
             "score": 66,
             "signal": "sell",
             "price": 14.26
-          },
-          "VIVT3": {
-            "score": 66,
-            "signal": "sell",
-            "price": 34.57
           },
           "YDUQ3": {
             "score": 66,
@@ -277882,11 +277778,6 @@
             "signal": "sell",
             "price": 6.66
           },
-          "CASH3": {
-            "score": 65,
-            "signal": "sell",
-            "price": 3.54
-          },
           "CPLE3": {
             "score": 65,
             "signal": "sell",
@@ -277901,6 +277792,16 @@
             "score": 65,
             "signal": "sell",
             "price": 0.76
+          },
+          "EUCA3": {
+            "score": 65,
+            "signal": "sell",
+            "price": 18.15
+          },
+          "HBSA3": {
+            "score": 65,
+            "signal": "sell",
+            "price": 3.39
           },
           "KEPL3": {
             "score": 65,
@@ -277922,10 +277823,20 @@
             "signal": "sell",
             "price": 5.55
           },
+          "VIVT3": {
+            "score": 65,
+            "signal": "sell",
+            "price": 34.57
+          },
           "BRST3": {
             "score": 64,
             "signal": "sell",
             "price": 2.62
+          },
+          "CASH3": {
+            "score": 64,
+            "signal": "sell",
+            "price": 3.54
           },
           "ETER3": {
             "score": 64,
@@ -277992,20 +277903,10 @@
             "signal": "sell",
             "price": 22
           },
-          "BBAS3": {
-            "score": 63,
-            "signal": "sell",
-            "price": 16.16
-          },
           "BRAP3": {
             "score": 63,
             "signal": "sell",
             "price": 15
-          },
-          "BRAP4": {
-            "score": 63,
-            "signal": "sell",
-            "price": 16.35
           },
           "DESK3": {
             "score": 63,
@@ -278047,10 +277948,15 @@
             "signal": "sell",
             "price": 4.51
           },
-          "DXCO3": {
+          "BBAS3": {
             "score": 62,
             "signal": "sell",
-            "price": 4.83
+            "price": 16.16
+          },
+          "BRAP4": {
+            "score": 62,
+            "signal": "sell",
+            "price": 16.35
           },
           "MOVI3": {
             "score": 62,
@@ -278122,6 +278028,11 @@
             "signal": "sell",
             "price": 12.07
           },
+          "DXCO3": {
+            "score": 61,
+            "signal": "sell",
+            "price": 4.83
+          },
           "HBRE3": {
             "score": 61,
             "signal": "sell",
@@ -278167,11 +278078,6 @@
             "signal": "sell",
             "price": 16.15
           },
-          "SMTO3": {
-            "score": 60,
-            "signal": "sell",
-            "price": 15.6
-          },
           "TPIS3": {
             "score": 60,
             "signal": "sell",
@@ -278212,10 +278118,10 @@
             "signal": "sell",
             "price": 35.57
           },
-          "FRAS3": {
+          "SMTO3": {
             "score": 59,
             "signal": "sell",
-            "price": 19.53
+            "price": 15.6
           },
           "UCAS3": {
             "score": 59,
@@ -278231,6 +278137,11 @@
             "score": 58,
             "signal": "sell",
             "price": 54
+          },
+          "FRAS3": {
+            "score": 58,
+            "signal": "sell",
+            "price": 19.53
           },
           "PEAB4": {
             "score": 58,
@@ -278277,11 +278188,6 @@
             "signal": "sell",
             "price": 11.69
           },
-          "AZTE3": {
-            "score": 56,
-            "signal": "sell",
-            "price": 0.61
-          },
           "CTKA3": {
             "score": 56,
             "signal": "sell",
@@ -278291,11 +278197,6 @@
             "score": 56,
             "signal": "sell",
             "price": 42.17
-          },
-          "NATU3": {
-            "score": 56,
-            "signal": "sell",
-            "price": 4.36
           },
           "PRNR3": {
             "score": 56,
@@ -278322,6 +278223,11 @@
             "signal": "sell",
             "price": 9.16
           },
+          "AZTE3": {
+            "score": 55,
+            "signal": "sell",
+            "price": 0.61
+          },
           "BMEB3": {
             "score": 55,
             "signal": "sell",
@@ -278341,6 +278247,11 @@
             "score": 55,
             "signal": "sell",
             "price": 2.55
+          },
+          "NATU3": {
+            "score": 55,
+            "signal": "sell",
+            "price": 4.36
           },
           "RAPT3": {
             "score": 55,
@@ -278547,15 +278458,15 @@
             "signal": "sell",
             "price": 1.83
           },
+          "BRKM6": {
+            "score": 39,
+            "signal": "sell",
+            "price": 3.5
+          },
           "PTBL3": {
             "score": 38,
             "signal": "sell",
             "price": 1.29
-          },
-          "BRKM6": {
-            "score": 37,
-            "signal": "sell",
-            "price": 3.5
           },
           "ONCO3": {
             "score": 25,
@@ -278594,11 +278505,6 @@
             "signal": "buy",
             "price": 26.5
           },
-          "BRSR5": {
-            "score": 84,
-            "signal": "buy",
-            "price": 17
-          },
           "CALI3": {
             "score": 84,
             "signal": "buy",
@@ -278609,20 +278515,20 @@
             "signal": "buy",
             "price": 17.44
           },
-          "TEND3": {
-            "score": 84,
+          "BRSR5": {
+            "score": 83,
             "signal": "buy",
-            "price": 14.26
+            "price": 17
           },
           "DIRR3": {
             "score": 83,
             "signal": "buy",
             "price": 8.56
           },
-          "PINE4": {
+          "TEND3": {
             "score": 83,
             "signal": "buy",
-            "price": 10.01
+            "price": 14.26
           },
           "VULC3": {
             "score": 83,
@@ -278658,6 +278564,11 @@
             "score": 82,
             "signal": "buy",
             "price": 9.5
+          },
+          "PINE4": {
+            "score": 82,
+            "signal": "buy",
+            "price": 10.01
           },
           "PSSA3": {
             "score": 82,
@@ -278774,11 +278685,6 @@
             "signal": "buy",
             "price": 2.15
           },
-          "BMGB4": {
-            "score": 78,
-            "signal": "buy",
-            "price": 4.77
-          },
           "CEBR3": {
             "score": 78,
             "signal": "buy",
@@ -278799,11 +278705,6 @@
             "signal": "buy",
             "price": 12.95
           },
-          "LPSB3": {
-            "score": 78,
-            "signal": "buy",
-            "price": 0.98
-          },
           "RECV3": {
             "score": 78,
             "signal": "buy",
@@ -278813,6 +278714,11 @@
             "score": 78,
             "signal": "buy",
             "price": 30.78
+          },
+          "BMGB4": {
+            "score": 77,
+            "signal": "buy",
+            "price": 4.77
           },
           "BMOB3": {
             "score": 77,
@@ -278828,6 +278734,11 @@
             "score": 77,
             "signal": "buy",
             "price": 43.42
+          },
+          "LPSB3": {
+            "score": 77,
+            "signal": "buy",
+            "price": 0.98
           },
           "PETR3": {
             "score": 77,
@@ -278859,11 +278770,6 @@
             "signal": "buy",
             "price": 10
           },
-          "BRAV3": {
-            "score": 76,
-            "signal": "buy",
-            "price": 12.07
-          },
           "ITUB4": {
             "score": 76,
             "signal": "buy",
@@ -278888,6 +278794,11 @@
             "score": 76,
             "signal": "buy",
             "price": 2.39
+          },
+          "BRAV3": {
+            "score": 75,
+            "signal": "buy",
+            "price": 12.07
           },
           "CASH3": {
             "score": 75,
@@ -279069,11 +278980,6 @@
             "signal": "buy",
             "price": 157.86
           },
-          "CPFE3": {
-            "score": 71,
-            "signal": "buy",
-            "price": 42.42
-          },
           "DOTZ3": {
             "score": 71,
             "signal": "buy",
@@ -279114,10 +279020,10 @@
             "signal": "buy",
             "price": 0.52
           },
-          "ARND3": {
+          "CPFE3": {
             "score": 70,
             "signal": "buy",
-            "price": 0.73
+            "price": 42.42
           },
           "EALT3": {
             "score": 70,
@@ -279149,15 +279055,15 @@
             "signal": "buy",
             "price": 14.62
           },
+          "ARND3": {
+            "score": 69,
+            "signal": "sell",
+            "price": 0.73
+          },
           "BALM4": {
             "score": 69,
             "signal": "sell",
             "price": 17.6
-          },
-          "BEES3": {
-            "score": 69,
-            "signal": "sell",
-            "price": 9.11
           },
           "CXSE3": {
             "score": 69,
@@ -279209,6 +279115,11 @@
             "signal": "sell",
             "price": 22
           },
+          "BEES3": {
+            "score": 68,
+            "signal": "sell",
+            "price": 9.11
+          },
           "BEES4": {
             "score": 68,
             "signal": "sell",
@@ -279239,11 +279150,6 @@
             "signal": "sell",
             "price": 17.19
           },
-          "QUAL3": {
-            "score": 68,
-            "signal": "sell",
-            "price": 1.72
-          },
           "SBFG3": {
             "score": 68,
             "signal": "sell",
@@ -279273,11 +279179,6 @@
             "score": 67,
             "signal": "sell",
             "price": 16.35
-          },
-          "CGRA3": {
-            "score": 67,
-            "signal": "sell",
-            "price": 22
           },
           "CMIG3": {
             "score": 67,
@@ -279318,6 +279219,11 @@
             "score": 67,
             "signal": "sell",
             "price": 1.6
+          },
+          "QUAL3": {
+            "score": 67,
+            "signal": "sell",
+            "price": 1.72
           },
           "RANI3": {
             "score": 67,
@@ -279363,6 +279269,11 @@
             "score": 66,
             "signal": "sell",
             "price": 6.66
+          },
+          "CGRA3": {
+            "score": 66,
+            "signal": "sell",
+            "price": 22
           },
           "FRAS3": {
             "score": 66,
@@ -279724,11 +279635,6 @@
             "signal": "sell",
             "price": 35.45
           },
-          "POSI3": {
-            "score": 57,
-            "signal": "sell",
-            "price": 3.44
-          },
           "AGRO3": {
             "score": 56,
             "signal": "sell",
@@ -279768,6 +279674,11 @@
             "score": 56,
             "signal": "sell",
             "price": 34.28
+          },
+          "POSI3": {
+            "score": 56,
+            "signal": "sell",
+            "price": 3.44
           },
           "SCAR3": {
             "score": 56,
@@ -279874,6 +279785,11 @@
             "signal": "sell",
             "price": 0.6
           },
+          "BRKM3": {
+            "score": 49,
+            "signal": "sell",
+            "price": 3.52
+          },
           "UNIP3": {
             "score": 49,
             "signal": "sell",
@@ -279884,20 +279800,10 @@
             "signal": "sell",
             "price": 9.75
           },
-          "BRKM3": {
-            "score": 48,
-            "signal": "sell",
-            "price": 3.52
-          },
           "BRKM5": {
             "score": 48,
             "signal": "sell",
             "price": 1.83
-          },
-          "CSAN3": {
-            "score": 48,
-            "signal": "sell",
-            "price": 3.65
           },
           "HBOR3": {
             "score": 48,
@@ -279918,6 +279824,16 @@
             "score": 48,
             "signal": "sell",
             "price": 47.8
+          },
+          "BRKM6": {
+            "score": 47,
+            "signal": "sell",
+            "price": 3.5
+          },
+          "CSAN3": {
+            "score": 47,
+            "signal": "sell",
+            "price": 3.65
           },
           "UNIP5": {
             "score": 47,
@@ -279943,11 +279859,6 @@
             "score": 46,
             "signal": "sell",
             "price": 333.85
-          },
-          "BRKM6": {
-            "score": 46,
-            "signal": "sell",
-            "price": 3.5
           },
           "TCSA3": {
             "score": 46,
@@ -280046,11 +279957,6 @@
             "signal": "buy",
             "price": 13.28
           },
-          "ITSA4": {
-            "score": 81,
-            "signal": "buy",
-            "price": 12.95
-          },
           "LAVV3": {
             "score": 81,
             "signal": "buy",
@@ -280075,6 +279981,11 @@
             "score": 80,
             "signal": "buy",
             "price": 8.56
+          },
+          "ITSA4": {
+            "score": 80,
+            "signal": "buy",
+            "price": 12.95
           },
           "LEVE3": {
             "score": 80,
@@ -280102,7 +280013,7 @@
             "price": 14.26
           },
           "ITUB3": {
-            "score": 79,
+            "score": 78,
             "signal": "buy",
             "price": 43.42
           },
@@ -280140,11 +280051,6 @@
             "score": 76,
             "signal": "buy",
             "price": 10.8
-          },
-          "CEBR3": {
-            "score": 76,
-            "signal": "buy",
-            "price": 22.9
           },
           "CEBR5": {
             "score": 76,
@@ -280195,6 +280101,11 @@
             "score": 75,
             "signal": "buy",
             "price": 44
+          },
+          "CEBR3": {
+            "score": 75,
+            "signal": "buy",
+            "price": 22.9
           },
           "CXSE3": {
             "score": 75,
@@ -280341,16 +280252,6 @@
             "signal": "buy",
             "price": 14.7
           },
-          "BEES3": {
-            "score": 71,
-            "signal": "buy",
-            "price": 9.11
-          },
-          "BEES4": {
-            "score": 71,
-            "signal": "buy",
-            "price": 9.4
-          },
           "BLAU3": {
             "score": 71,
             "signal": "buy",
@@ -280390,6 +280291,16 @@
             "score": 71,
             "signal": "buy",
             "price": 34.57
+          },
+          "BEES3": {
+            "score": 70,
+            "signal": "buy",
+            "price": 9.11
+          },
+          "BEES4": {
+            "score": 70,
+            "signal": "buy",
+            "price": 9.4
           },
           "CLSC3": {
             "score": 70,
@@ -280496,11 +280407,6 @@
             "signal": "sell",
             "price": 28.63
           },
-          "PFRM3": {
-            "score": 67,
-            "signal": "sell",
-            "price": 8.29
-          },
           "SHUL4": {
             "score": 67,
             "signal": "sell",
@@ -280535,6 +280441,11 @@
             "score": 66,
             "signal": "sell",
             "price": 23.25
+          },
+          "PFRM3": {
+            "score": 66,
+            "signal": "sell",
+            "price": 8.29
           },
           "RANI3": {
             "score": 66,
@@ -280586,11 +280497,6 @@
             "signal": "sell",
             "price": 32.28
           },
-          "VITT3": {
-            "score": 65,
-            "signal": "sell",
-            "price": 2.66
-          },
           "WLMM4": {
             "score": 65,
             "signal": "sell",
@@ -280636,10 +280542,10 @@
             "signal": "sell",
             "price": 12.98
           },
-          "VTRU3": {
+          "VITT3": {
             "score": 64,
             "signal": "sell",
-            "price": 13.82
+            "price": 2.66
           },
           "CBAV3": {
             "score": 63,
@@ -280700,6 +280606,11 @@
             "score": 63,
             "signal": "sell",
             "price": 9.17
+          },
+          "VTRU3": {
+            "score": 63,
+            "signal": "sell",
+            "price": 13.82
           },
           "WLMM3": {
             "score": 63,
@@ -280766,11 +280677,6 @@
             "signal": "sell",
             "price": 15.5
           },
-          "CAML3": {
-            "score": 59,
-            "signal": "sell",
-            "price": 5.36
-          },
           "ESPA3": {
             "score": 59,
             "signal": "sell",
@@ -280785,6 +280691,11 @@
             "score": 58,
             "signal": "sell",
             "price": 12.07
+          },
+          "CAML3": {
+            "score": 58,
+            "signal": "sell",
+            "price": 5.36
           },
           "ECOR3": {
             "score": 58,
@@ -280816,11 +280727,6 @@
             "signal": "sell",
             "price": 23.23
           },
-          "REDE3": {
-            "score": 58,
-            "signal": "sell",
-            "price": 5.16
-          },
           "VAMO3": {
             "score": 58,
             "signal": "sell",
@@ -280840,6 +280746,11 @@
             "score": 57,
             "signal": "sell",
             "price": 2.23
+          },
+          "REDE3": {
+            "score": 57,
+            "signal": "sell",
+            "price": 5.16
           },
           "SYNE3": {
             "score": 57,
@@ -280896,15 +280807,15 @@
             "signal": "sell",
             "price": 30
           },
-          "DESK3": {
-            "score": 54,
-            "signal": "sell",
-            "price": 20.13
-          },
           "ENGI3": {
             "score": 54,
             "signal": "sell",
             "price": 12.4
+          },
+          "DESK3": {
+            "score": 53,
+            "signal": "sell",
+            "price": 20.13
           },
           "ENGI4": {
             "score": 53,
@@ -280956,11 +280867,6 @@
             "signal": "sell",
             "price": 6.06
           },
-          "SOJA3": {
-            "score": 51,
-            "signal": "sell",
-            "price": 4.25
-          },
           "YDUQ3": {
             "score": 51,
             "signal": "sell",
@@ -280981,15 +280887,15 @@
             "signal": "sell",
             "price": 8.01
           },
+          "SOJA3": {
+            "score": 50,
+            "signal": "sell",
+            "price": 4.25
+          },
           "EQTL3": {
             "score": 49,
             "signal": "sell",
             "price": 35.57
-          },
-          "JALL3": {
-            "score": 49,
-            "signal": "sell",
-            "price": 2.14
           },
           "PEAB4": {
             "score": 49,
@@ -281000,6 +280906,11 @@
             "score": 48,
             "signal": "sell",
             "price": 9.75
+          },
+          "JALL3": {
+            "score": 48,
+            "signal": "sell",
+            "price": 2.14
           },
           "POSI3": {
             "score": 48,
@@ -281036,11 +280947,6 @@
             "signal": "sell",
             "price": 8.75
           },
-          "RAPT3": {
-            "score": 44,
-            "signal": "sell",
-            "price": 6.19
-          },
           "TPIS3": {
             "score": 44,
             "signal": "sell",
@@ -281065,6 +280971,11 @@
             "score": 43,
             "signal": "sell",
             "price": 19.94
+          },
+          "RAPT3": {
+            "score": 43,
+            "signal": "sell",
+            "price": 6.19
           },
           "SCAR3": {
             "score": 43,
