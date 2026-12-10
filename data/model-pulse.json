@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:31:32.220Z",
+  "generatedAt": "2026-12-10T15:29:27.143Z",
   "referenceDate": "2026-12-09",
   "previousReferenceDate": "2026-12-08",
   "modelVersion": "b3-score-4.0",
@@ -872,6 +872,24 @@
             "growth": 33,
             "risk": 33,
             "confidence": 95
+          },
+          "previousScore": 65,
+          "previousSignal": "sell",
+          "delta": -1
+        },
+        {
+          "ticker": "PEAB3",
+          "name": "Par Al Bahia",
+          "price": 33.25,
+          "score": 64,
+          "signal": "sell",
+          "confidence": 74,
+          "parts": {
+            "fundamentals": 62,
+            "valuation": 76,
+            "growth": 55,
+            "risk": 62,
+            "confidence": 74
           },
           "previousScore": 65,
           "previousSignal": "sell",
@@ -280802,7 +280820,7 @@
     },
     {
       "date": "2026-12-09",
-      "generatedAt": "2026-12-10T11:31:32.220Z",
+      "generatedAt": "2026-12-10T15:29:27.143Z",
       "modelVersion": "b3-score-4.0",
       "strategies": {
         "swing": {
@@ -281546,11 +281564,6 @@
             "signal": "sell",
             "price": 5
           },
-          "MNDL3": {
-            "score": 66,
-            "signal": "sell",
-            "price": 18.5
-          },
           "NUTR3": {
             "score": 66,
             "signal": "sell",
@@ -281590,6 +281603,11 @@
             "score": 65,
             "signal": "sell",
             "price": 8.08
+          },
+          "MNDL3": {
+            "score": 65,
+            "signal": "sell",
+            "price": 18.5
           },
           "MTSA4": {
             "score": 65,
@@ -283118,11 +283136,6 @@
             "signal": "sell",
             "price": 3.22
           },
-          "PEAB3": {
-            "score": 65,
-            "signal": "sell",
-            "price": 33.25
-          },
           "REDE3": {
             "score": 65,
             "signal": "sell",
@@ -283167,6 +283180,11 @@
             "score": 64,
             "signal": "sell",
             "price": 2.55
+          },
+          "PEAB3": {
+            "score": 64,
+            "signal": "sell",
+            "price": 33.25
           },
           "PEAB4": {
             "score": 64,
