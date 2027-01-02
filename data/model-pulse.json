@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:59:29.702Z",
+  "generatedAt": "2027-01-02T03:40:32.116Z",
   "referenceDate": "2026-12-30",
   "previousReferenceDate": "2026-12-29",
   "modelVersion": "b3-score-4.0",
@@ -1001,24 +1001,6 @@
           "delta": 2
         },
         {
-          "ticker": "PEAB3",
-          "name": "Par Al Bahia",
-          "price": 31.5,
-          "score": 67,
-          "signal": "sell",
-          "confidence": 85,
-          "parts": {
-            "fundamentals": 66,
-            "valuation": 76,
-            "growth": 55,
-            "risk": 60,
-            "confidence": 85
-          },
-          "previousScore": 65,
-          "previousSignal": "sell",
-          "delta": 2
-        },
-        {
           "ticker": "FLRY3",
           "name": "Fleury",
           "price": 21.9,
@@ -1089,6 +1071,24 @@
           "previousScore": 56,
           "previousSignal": "sell",
           "delta": 2
+        },
+        {
+          "ticker": "UNIP3",
+          "name": "Unipar",
+          "price": 41.42,
+          "score": 50,
+          "signal": "sell",
+          "confidence": 93,
+          "parts": {
+            "fundamentals": 50,
+            "valuation": 46,
+            "growth": 26,
+            "risk": 68,
+            "confidence": 93
+          },
+          "previousScore": 52,
+          "previousSignal": "sell",
+          "delta": -2
         }
       ],
       "enteredTop4": [
@@ -1389,13 +1389,13 @@
           "price": 31.5,
           "score": 61,
           "signal": "sell",
-          "confidence": 85,
+          "confidence": 79,
           "parts": {
             "quality": 42,
             "dividends": 70,
             "valuation": 76,
             "risk": 60,
-            "confidence": 85
+            "confidence": 79
           },
           "previousScore": 50,
           "previousSignal": "sell",
@@ -333638,7 +333638,7 @@
     },
     {
       "date": "2026-12-30",
-      "generatedAt": "2027-01-01T03:59:29.702Z",
+      "generatedAt": "2027-01-02T03:40:32.116Z",
       "modelVersion": "b3-score-4.0",
       "strategies": {
         "swing": {
@@ -334702,11 +334702,6 @@
             "signal": "sell",
             "price": 8.42
           },
-          "PEAB3": {
-            "score": 58,
-            "signal": "sell",
-            "price": 31.5
-          },
           "POSI3": {
             "score": 58,
             "signal": "sell",
@@ -334741,6 +334736,11 @@
             "score": 57,
             "signal": "sell",
             "price": 5.57
+          },
+          "PEAB3": {
+            "score": 57,
+            "signal": "sell",
+            "price": 31.5
           },
           "PEAB4": {
             "score": 57,
@@ -335814,11 +335814,6 @@
             "signal": "sell",
             "price": 1.8
           },
-          "PEAB3": {
-            "score": 67,
-            "signal": "sell",
-            "price": 31.5
-          },
           "QUAL3": {
             "score": 67,
             "signal": "sell",
@@ -335893,6 +335888,11 @@
             "score": 66,
             "signal": "sell",
             "price": 3.5
+          },
+          "PEAB3": {
+            "score": 66,
+            "signal": "sell",
+            "price": 31.5
           },
           "PEAB4": {
             "score": 66,
